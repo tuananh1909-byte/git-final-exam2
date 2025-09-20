@@ -1,0 +1,3 @@
+Git rất hữu ích
+Git giúp quản lý source code
+Git hỗ trợ teamwork hiệu quả
