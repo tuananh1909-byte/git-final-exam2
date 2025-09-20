@@ -1,3 +1,5 @@
 Git rất hữu ích
 Git giúp quản lý source code
 Git hỗ trợ teamwork hiệu quả
+Reset cho phép quay lại commit trước
+Revert dùng để đảo commit
